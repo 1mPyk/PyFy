@@ -8,8 +8,8 @@ from urllib.parse import urlparse
 from win32com.client import Dispatch
 
 # Настройки
-CURRENT_VERSION = "1.4.1"
-CURRENT_UPDATER_VERSION = "1.4.1"
+CURRENT_VERSION = "1.4.3"
+CURRENT_UPDATER_VERSION = "1.4.3"
 VERSION_URL = (
     "https://raw.githubusercontent.com/1mPyk/Testmain/refs/heads/main/versionPyFy.txt"
 )

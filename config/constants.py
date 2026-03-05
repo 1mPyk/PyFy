@@ -9,7 +9,7 @@ def get_current_path():
         return os.path.dirname(os.path.abspath(__file__))
 
 
-VERSION = "1.4.1"
+VERSION = "1.4.3"
 VERSION_URL = (
     "https://raw.githubusercontent.com/1mPyk/Testmain/refs/heads/main/versionPyFy.txt"
 )
