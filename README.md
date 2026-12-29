@@ -1,5 +1,5 @@
 # PyFy
-
+# IMPORTANT THIS ISNT LAST VERSION, JUST TIRED OF UPDATING THIS
 PyFy is a lightweight desktop music player for Windows.  
 It lets you play your local music files with a clean interface and simple controls.
 
